@@ -10,7 +10,7 @@ EnerViento es un sitio para una empresa ficticia que difunde la **tecnología e�
 
 ## ✨ Características
 
-- **Portada con video de fondo** que se carga solo cuando conviene (pantallas anchas, sin modo ahorro de datos ni `prefers-reduced-motion`); en mobile se ve una imagen liviana.
+- **Portada con video de fondo** comprimido a 720p (de 24 MB a 1.3 MB) que se omite con modo ahorro de datos o `prefers-reduced-motion`.
 - **Formulario de contacto funcional** con [Netlify Forms](https://docs.netlify.com/forms/setup/): envío asíncrono, validación nativa y anti-spam con honeypot.
 - **Diseño responsive** mobile-first con menú a pantalla completa en mobile.
 - **Rendimiento:** imágenes en WebP (de ~19 MB a ~1 MB), carga diferida (`loading="lazy"`), video de YouTube que se inserta recién al hacer clic y caché larga de assets.

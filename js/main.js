@@ -73,9 +73,7 @@
   if (heroVideo) {
     const conn = navigator.connection || {};
     const slow = conn.saveData || /(^|-)2g$/.test(conn.effectiveType || "");
-    const wide = window.matchMedia("(min-width: 768px)").matches;
-
-    if (!reduceMotion && !slow && wide) {
+    if (!reduceMotion && !slow) {
       const source = document.createElement("source");
       source.src = heroVideo.dataset.src;
       source.type = "video/mp4";
