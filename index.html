@@ -1,26 +1,303 @@
 <!DOCTYPE html>
-<html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-        <link rel="shortcut icon" href="./assets/assets-home/ICON.ico" type="image/x-icon">
-        <link rel="stylesheet" href="./style/style-start.css">
-        <title>ENERVIENTO</title>
-    </head>
-    <body>
-        <header>
-            <div class="banner">
-                <video autoplay loop muted plays-inline>
-                    <source src="./assets/assets-start/1851190-uhd_3840_2160_25fps.mp4" type="video/mp4">
-                </video>
-                <div class="content">
-                    <h1><i class="bi bi-wind">ENERVIENTO</i></h1>
-                    <nav>
-                        <button type="button"><a href="/home.html">Entrar</a></button>
-                    </nav>
-                </div>
+<html lang="es" class="no-js">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnerViento · Energía eólica sin aspas</title>
+    <meta name="description" content="EnerViento: aerogeneradores sin aspas que generan electricidad por resonancia aeroelástica. Más silenciosos, más seguros y con menor mantenimiento.">
+    <meta name="theme-color" content="#012636">
+    <link rel="canonical" href="https://enerviento.netlify.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="EnerViento">
+    <meta property="og:title" content="EnerViento · Energía eólica sin aspas">
+    <meta property="og:description" content="Aerogeneradores que oscilan con el viento en lugar de girar.">
+    <meta property="og:url" content="https://enerviento.netlify.app/">
+    <meta property="og:image" content="https://enerviento.netlify.app/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="./assets/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preload" as="image" href="./assets/img/hero-poster.webp">
+    <link rel="stylesheet" href="./style/main.css">
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Principal">
+        <a class="brand" href="./index.html" aria-label="EnerViento, inicio"><i class="bi bi-wind" aria-hidden="true"></i>EnerViento</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+        <ul class="nav__links" id="menu">
+          <li><a href="./index.html" aria-current="page">Inicio</a></li>
+          <li><a href="./page/tecnologia.html">Tecnología</a></li>
+          <li><a href="./page/aboutus.html">Equipo</a></li>
+          <li><a class="btn btn--primary" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <!-- HERO -->
+      <section class="hero">
+        <video class="hero__media" data-src="./assets/video/hero.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="container hero__content">
+          <p class="eyebrow">Resonancia aeroelástica</p>
+          <h1 class="title-xl hero__title">Energía eólica <span>sin aspas</span></h1>
+          <p class="lead">Aerogeneradores que oscilan con el viento en lugar de girar: más silenciosos, más seguros y con menos mantenimiento.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="./page/tecnologia.html">Cómo funciona <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn--ghost" href="#video"><i class="bi bi-play-fill" aria-hidden="true"></i> Ver video</a>
+          </div>
+        </div>
+        <a class="hero__scroll" href="#nosotros" aria-label="Bajar a la siguiente sección"><i class="bi bi-chevron-down" aria-hidden="true"></i></a>
+      </section>
+
+      <!-- QUIÉNES SOMOS -->
+      <section class="section" id="nosotros">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Quiénes somos</p>
+            <h2 class="title-lg">Una nueva forma de aprovechar el viento</h2>
+          </div>
+          <div class="split-grid">
+            <article class="split-card reveal">
+              <h3>EnerViento</h3>
+              <p>Traemos un avance tecnológico: la energía eólica por oscilación. Nuestra tarea es implementar aerogeneradores sin aspas que funcionan mediante resonancia aeroelástica.</p>
+            </article>
+            <article class="split-card split-card--dark reveal" style="--delay: .1s">
+              <h3>Tecnología EnerViento</h3>
+              <p>Un aerogenerador de resonancia inducida por vorticidad: una nueva clase de generador eólico. La innovación está en su geometría inusual y en cómo aprovecha la vibración con mayor eficacia.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALERÍA -->
+      <section class="section section--paper" aria-labelledby="pilares-title">
+        <div class="container">
+          <div class="section-head section-head--center reveal">
+            <p class="eyebrow">Por qué sin aspas</p>
+            <h2 class="title-lg" id="pilares-title">Simple por diseño</h2>
+          </div>
+          <div class="gallery">
+            <figure class="gallery__item reveal">
+              <img src="./assets/img/gallery-1.webp" alt="Tres mástiles EnerViento instalados junto a una laguna" width="690" height="828" loading="lazy">
+              <figcaption><strong>Innovador</strong><span>Sin rotor, sin engranajes, sin aspas.</span></figcaption>
+            </figure>
+            <figure class="gallery__item reveal" style="--delay: .1s">
+              <img src="./assets/img/gallery-2.webp" alt="Mástil instalado al atardecer junto a una estructura de prueba" width="690" height="828" loading="lazy">
+              <figcaption><strong>Eficaz</strong><span>Siempre orientado al viento.</span></figcaption>
+            </figure>
+            <figure class="gallery__item reveal" style="--delay: .2s">
+              <img src="./assets/img/gallery-3.webp" alt="Mástil vertical contra el cielo azul" width="690" height="828" loading="lazy">
+              <figcaption><strong>Menos costo</strong><span>Fabricación e instalación sencillas.</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- EN QUÉ CONSISTE -->
+      <section class="section">
+        <div class="container grid-2">
+          <div class="reveal">
+            <p class="eyebrow">¿En qué consiste?</p>
+            <h2 class="title-lg">Un cilindro que vibra y genera electricidad</h2>
+            <p class="lead">Un cilindro fijo vertical se coloca sobre una varilla elástica empotrada en el suelo. Dentro de un rango de velocidad del viento, el cilindro oscila y un alternador transforma esa energía mecánica en electricidad.</p>
+            <a class="btn btn--dark" href="./page/tecnologia.html">Saber más <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="feature__media reveal" style="--delay: .1s">
+            <img src="./assets/img/estructura.webp" alt="Diagrama del mástil: base fija, núcleo de carbono, alternador sintonizado y mástil libre" width="800" height="800" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <!-- FABRICACIÓN -->
+      <section class="section section--dark" data-rail>
+        <div class="container">
+          <div class="head-row reveal">
+            <div class="section-head">
+              <p class="eyebrow">Fabricación</p>
+              <h2 class="title-lg">Del taller al campo</h2>
             </div>
-        </header>
-    </body>
+            <div class="rail-controls">
+              <button class="icon-btn" type="button" data-rail-prev aria-label="Imagen anterior"><i class="bi bi-arrow-left" aria-hidden="true"></i></button>
+              <button class="icon-btn" type="button" data-rail-next aria-label="Imagen siguiente"><i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+            </div>
+          </div>
+          <div class="rail reveal" tabindex="0" aria-label="Galería de fabricación">
+            <figure>
+              <img src="./assets/img/fabrica-1.webp" alt="Secciones del mástil vistas desde arriba en el taller" width="1280" height="608" loading="lazy">
+              <figcaption>Secciones internas del mástil, listas para ensamblar.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/img/fabrica-2.webp" alt="Cilindros blancos apilados en el taller" width="1280" height="608" loading="lazy">
+              <figcaption>Cilindros livianos: menos material que un aerogenerador tradicional.</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/img/fabrica-3.webp" alt="Mástil completo apoyado horizontalmente en el taller" width="1280" height="608" loading="lazy">
+              <figcaption>Mástil completo antes de su instalación.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- BENEFICIOS -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head section-head--center reveal">
+            <p class="eyebrow">Beneficios</p>
+            <h2 class="title-lg">Pensado para convivir con las ciudades</h2>
+          </div>
+          <div class="cards">
+            <article class="card reveal">
+              <div class="card__icon"><i class="bi bi-volume-mute" aria-hidden="true"></i></div>
+              <h3>Más silencioso</h3>
+              <p>Sin aspas girando no hay ruido aerodinámico: ideal para zonas urbanas y residenciales.</p>
+            </article>
+            <article class="card reveal" style="--delay: .1s">
+              <div class="card__icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
+              <h3>Menor mantenimiento</h3>
+              <p>Sin ejes, engranajes ni frenos: las piezas no rozan entre sí y se desgastan mucho menos.</p>
+            </article>
+            <article class="card reveal" style="--delay: .2s">
+              <div class="card__icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+              <h3>Más seguro</h3>
+              <p>Inofensivo para la fauna y con menos espacio requerido alrededor de cada equipo.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section class="section section--ink" id="video">
+        <div class="container">
+          <div class="section-head section-head--center reveal">
+            <p class="eyebrow">Video</p>
+            <h2 class="title-lg">El futuro eólico</h2>
+          </div>
+          <div class="video-embed reveal" data-youtube="T_1TOABY-is" data-title="El futuro eólico">
+            <button type="button" aria-label="Reproducir video: El futuro eólico">
+              <span class="video-embed__play"><i class="bi bi-play-fill" aria-hidden="true"></i></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- UBICACIÓN -->
+      <section class="section" id="ubicacion">
+        <div class="container">
+          <div class="grid-2" style="margin-bottom: 2.5rem">
+            <div class="reveal">
+              <p class="eyebrow">¿Dónde encontrarnos?</p>
+              <h2 class="title-lg">Co-working EnerViento</h2>
+            </div>
+            <ul class="info-list reveal" style="margin-top: 0">
+              <li><i class="bi bi-geo-alt" aria-hidden="true"></i><div><strong>Av. del Libertador 7208</strong><span>Ciudad Autónoma de Buenos Aires</span></div></li>
+              <li><i class="bi bi-calendar-check" aria-hidden="true"></i><div><strong>Visitas con cita previa</strong><span>Escribinos y coordinamos una reunión.</span></div></li>
+            </ul>
+          </div>
+          <div class="location reveal">
+            <div class="location__photo">
+              <img src="./assets/img/coworking-1.webp" alt="Edificio del co-working EnerViento" width="1200" height="798" loading="lazy">
+            </div>
+            <div class="location__map">
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6525.194994958866!2d-58.45400099677915!3d-34.54748494999862!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb4268441a75b%3A0x4d151c6a773d15d6!2sAv.%20del%20Libertador%207208%2C%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1713440676433!5m2!1ses!2sar" title="Mapa: Av. del Libertador 7208, CABA" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section class="section section--dark" id="contacto">
+        <div class="container grid-2">
+          <div class="contact-aside reveal">
+            <p class="eyebrow">Contacto</p>
+            <h2 class="title-lg">¿Querés saber más?</h2>
+            <p class="lead">Contanos sobre tu proyecto o tu consulta y te respondemos a la brevedad.</p>
+            <ul class="info-list">
+              <li><i class="bi bi-lightning-charge" aria-hidden="true"></i><div><strong>Proyectos e instalaciones</strong><span>Urbanos, rurales y off-shore.</span></div></li>
+              <li><i class="bi bi-people" aria-hidden="true"></i><div><strong>Conocé al equipo</strong><span><a href="./page/aboutus.html">Ver quiénes desarrollaron este sitio →</a></span></div></li>
+            </ul>
+          </div>
+
+          <form class="form-card reveal" name="contacto" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field" style="--delay: .1s">
+            <input type="hidden" name="form-name" value="contacto">
+            <p class="visually-hidden"><label>No completar: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nombre">Nombre</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="given-name" required>
+              </div>
+              <div class="field">
+                <label for="apellido">Apellido</label>
+                <input id="apellido" name="apellido" type="text" autocomplete="family-name">
+              </div>
+              <div class="field full">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field full">
+                <label for="asunto">Asunto</label>
+                <input id="asunto" name="asunto" type="text">
+              </div>
+              <div class="field full">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" maxlength="500" required></textarea>
+                <small>Hasta 500 caracteres.</small>
+              </div>
+              <label class="check full">
+                <input type="checkbox" name="acepta" required>
+                Acepto que mis datos se usen solo para responder esta consulta.
+              </label>
+              <div class="form-footer full">
+                <p class="form-status" role="status" aria-live="polite"></p>
+                <button class="btn btn--dark" type="submit">Enviar mensaje <i class="bi bi-send" aria-hidden="true"></i></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="./index.html"><i class="bi bi-wind" aria-hidden="true"></i>EnerViento</a>
+            <p class="disclaimer">Proyecto final del curso Full Stack de Rolling Code (equipo 95i). EnerViento es una empresa ficticia; la tecnología y las imágenes de referencia corresponden a Vortex Bladeless.</p>
+          </div>
+          <div>
+            <h4>Sitio</h4>
+            <ul class="footer-links">
+              <li><a href="./index.html">Inicio</a></li>
+              <li><a href="./page/tecnologia.html">Tecnología</a></li>
+              <li><a href="./page/aboutus.html">Equipo</a></li>
+              <li><a href="#contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Proyecto</h4>
+            <ul class="footer-links">
+              <li><a href="https://github.com/diegoandrespizarro/Team-Technology" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Código en GitHub</a></li>
+              <li><a href="./page/aboutus.html#equipo">Desarrolladores</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2024 EnerViento · Team Technology</span>
+          <span>Hecho con HTML, CSS y JavaScript</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Volver arriba"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  </body>
 </html>

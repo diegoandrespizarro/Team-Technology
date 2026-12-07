@@ -1,241 +1,213 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="no-js">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <link rel="stylesheet" href="../style/styleNav.css">
-    <link rel="stylesheet" href="../style/styleForm.css">
-    <link rel="shortcut icon" href="../assets/assets-home/ICON.ico" type="image/x-icon">
+    <title>Equipo · EnerViento</title>
+    <meta name="description" content="El equipo de desarrolladores detrás de EnerViento, proyecto final del curso Full Stack de Rolling Code.">
+    <meta name="theme-color" content="#012636">
+    <link rel="canonical" href="https://enerviento.netlify.app/page/aboutus.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="EnerViento">
+    <meta property="og:title" content="Equipo · EnerViento">
+    <meta property="og:description" content="Seis desarrolladores, un proyecto final: conocé al equipo detrás de EnerViento.">
+    <meta property="og:url" content="https://enerviento.netlify.app/page/aboutus.html">
+    <meta property="og:image" content="https://enerviento.netlify.app/assets/img/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="../assets/img/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="../style/style-about.css">
-    <title>Nosotros</title>
+    <link rel="stylesheet" href="../style/main.css">
+    <script src="../js/main.js" defer></script>
   </head>
-  <body class="body">
-    <header>
-      <nav class="navbar navbarLogo fixed-top">
-        <div class="container-fluid accordion">
-          <a class="navbar-brand textLogo" href="../home.html"><i class="bi bi-wind">EnerViento</i></a>
-          <button class="navbar-toggler btnHambur" type="button" data-bs-toggle="offcanvas"
-            data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            <div class="offcanvas-body">
-              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 textSubnav">
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="../home.html">INICIO</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link active" aria-current="page" href="/page/tecnologia.html">TECNOLOGIA</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Principal">
+        <a class="brand" href="../index.html" aria-label="EnerViento, inicio"><i class="bi bi-wind" aria-hidden="true"></i>EnerViento</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+        <ul class="nav__links" id="menu">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="./tecnologia.html">Tecnología</a></li>
+          <li><a href="./aboutus.html" aria-current="page">Equipo</a></li>
+          <li><a class="btn btn--primary" href="../index.html#contacto">Contacto</a></li>
+        </ul>
       </nav>
     </header>
-    <section>
-      <div class="title2">
-        <div class="d-flex justify-content-center">
-          <h1>NUESTRO EQUIPO DE DESARROLLADORES</h1>
-        </div>
-        <div class="row row-cols-1 row-cols-md-3 g-4 contenedor">
-          <div class="col">
-            <div class="card h-100">
-              <div class="title">
-              </div>
-              <img src="../assets/assets-aboutus/diego-pizarro.jpeg" class="card-img-top imagen"
-                alt="Imagen Diego Pizarro">
-              <div class="card-body">
-                <h5 class="card-title descripcion">DIEGO PIZARRO</h5>
-                <p class="card-text descripcion">Mi objetivo como desarrollador es crear programas y aplicaciones que
-                  resuelvan conflictos del mundo real y mejore la vida de las personas. Esto implica dominar tecnologías
-                  relevantes, colaborar con equipos de trabajo, seguir aprendiendo y adaptarse a los avances tecnológicos.
-                </p>
-                </p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100">
-              <div class="title">
-              </div>
-              <img src="../assets/assets-aboutus/agostina-suarez.jpeg" class="card-img-top imagen"
-                alt="Imagen Agostina Suarez">
-              <div class="card-body">
-                <h5 class="card-title descripcion">AGOSTINA SUAREZ</h5>
-                <p class="card-text descripcion">Mi objetivo principal es aprender en el curso todo lo necesario hasta
-                  llegar a ser una buena full stack developer e incorporar mis conocimientos de diseño para el día de
-                  mañana encontrar trabajo ya sea en alguna empresa o ser lo suficientemente dinámica para trabajar
-                  freelance.</p>
-                </p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100">
-              <img src="../assets/assets-aboutus/lisandro-vera.jpeg" class="card-img-top imagen"
-                alt="Imagen Lisandro Vera">
-              <div class="card-body">
-                <h5 class="card-title descripcion">LISANDRO VERA</h5>
-                <p class="card-text descripcion">En busqueda de adquirir todo el conocimiento posible en desarrollo web,
-                  con el objetivo de transformarme en un gran profesional y formar parte de importantes proyectos. Entre
-                  ellos esta el anhelo personal de crear una red social de gran relevancia para los usuarios y poder
-                  posicionarla a nivel de las grandes empresas en la industria.</p>
-                <p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="row row-cols-1 row-cols-md-3 g-4 contenedor">
-          <div class="col">
-            <div class="card h-100">
-              <img src="../assets/assets-aboutus/mariano-godoy.jpeg" class="card-img-top imagen"
-                alt="Imagen Mariano Godoy">
-              <div class="card-body">
-                <h5 class="card-title descripcion">MARIANO GODOY</h5>
-                <p class="card-text descripcion">Mi objetivo primordial es capacitarme y prepararme para convertirme en un
-                  experimentado desarrolador Senior y no dejar de aprender cosas nuevas. Eso es lo que me motiva día a día
-                  , la constancia y dedicación son la base y fundamento de todo.</p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100">
-              <img src="../assets/assets-aboutus/lucas-ulloa.jpeg" class="card-img-top imagen" alt="Imagen Lucas Ulloa">
-              <div class="card-body">
-                <h5 class="card-title descripcion">LUCAS ULLOA</h5>
-                <p class="card-text descripcion">Mi meta es alistarme para construir un futuro siendo Nomada Digital, asi
-                  mismo dado el caso poder ser capaz de cumplir objetivos en un lapso de tiempo reducido. De forma remota
-                  y sin importar desde que lugar del planeta lo este haciendo.</p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-          <div class="col">
-            <div class="card h-100">
-              <img src="../assets/assets-aboutus/jeremias-pedraza.jpeg" class="card-img-top imagen"
-                alt="Imagen Jeremias Pedraza">
-              <div class="card-body">
-                <h5 class="card-title descripcion">JEREMIAS PEDRAZA</h5>
-                <p class="card-text descripcion">Actualmente me encuentro desarrollando mi carrera universitaria en el
-                  area de Ingenieria en sistemas. Mi objetivo es adquirir todo el aprendizaje posible en Rolling Code para
-                  asi en un futuro dedicarme a la programacion.</p>
-                </p>
-              </div>
-              <div class="card-footer descripcion">
-                <small class="text-body-secondary-descripcion">95i-Team Technology</small>
-              </div>
-            </div>
-          </div>
-        </div>
-    </section>
-    <div class="divForm">
-      <form action="#" target="" method="get" name="formDatosPersonales">
-        <h2 class="textContacto">CONTACTO</h2>
-        <label for="nombre">Nombre</label>
-        <input type="text" name="NOMBRE" id="nombre" placeholder="Nombre" />
-        <label for="apellidos">Apellidos</label>
-        <input type="text" name="APELLIDO" id="apellidos" placeholder="Apellido" />
-        <label for="email">Email</label>
-        <input type="email" name="EMAIL" id="email" placeholder="Email" required />
-        <label for="asunto">Asunto</label>
-        <input type="text" name="ASUNTO" id="asunto" placeholder="Asunto" />
-        <label for="mensaje">Mensaje</label>
-        <textarea name="mensaje" for="MENSAJE" placeholder="Describe tu consulta" maxlength="300"></textarea>
-        <div class="check">
-          <input type="checkbox" id="cbox2" value="second_checkbox" />
-          <label for="cbox2" class="checkBox">Acepto los términos y condiciones</label>
-        </div>
-        <input type="submit" name="enviar" value="enviar datos" />
-      </form>
-    </div>
-    <footer class="text-lg-start bg-body-secondary mt-5 pt-3">
-      <section class="footer">
-        <div class="container text-center text-md-start mt-3">
-          <h3 class="text-center">Desarrolladores</h3>
-          <div class="row mt-3">
-            <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
-              <h4 class="text-uppercase fw-bold mb-4">
-                <i class="bi bi-wind"></i>ENERVIENTO
-              </h4>
-              <h6>Equipo oficial representante de Vortex filial Argentina en pleno desarrollo y producción desde la idea
-                hasta el producto final. Estamos aquí con la misión de innovar el mercado con una estrategia
-                revolucionaria de energía eólica.</h6>
-            </div>
-            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
-              <h4>Diego Pizarro</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/diegoandrespizarro"
-                target="_blank" role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3329616216"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:diego.pizarro1986@gmail.com" target="_blank"
-                role="button"><i class="bi bi-envelope-at-fill"></i></a>
-              <h4>Lisandro Vera</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/LisandroVera" target="_blank"
-                role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3816930340"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:lisandroaugustovera01@gmail.com"
-                target="_blank" role="button"><i class="bi bi-envelope-at-fill"></i></a>
-            </div>
-            <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
-              <h4>Mariano Godoy</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/mariano-godoy"
-                target="_blank" role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3815744973"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:godoyjosemariano@hotmail.com" target="_blank"
-                role="button"><i class="bi bi-envelope-at-fill"></i></a>
-              <h4>Agostina Suarez</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/agosssuarez" target="_blank"
-                role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3815762174"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:magalisuarez285@gmail.com" target="_blank"
-                role="button"><i class="bi bi-envelope-at-fill"></i></a>
-            </div>
-            <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
-              <h4>Lucas Ulloa</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/1985laual" target="_blank"
-                role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3814473172"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:Luculloa@hotmail.com" target="_blank"
-                role="button"><i class="bi bi-envelope-at-fill"></i></a>
-              <h4>Jeremias Pedraza</h4>
-              <a class="btn btn-outline-secondary btn-floating m-1" href="https://github.com/jpedraza-1" target="_blank"
-                role="button"><i class="bi bi-github"></i></a>
-              <a class="btn btn-outline-success btn-floating m-1" href="https://api.whatsapp.com/send?phone=3816089745"
-                target="_blank" role="button"><i class="bi-whatsapp"></i></a>
-              <a class="btn btn-outline-info btn-floating m-1" href="mailto:recaldetvrc@gmail.com" target="_blank"
-                role="button"><i class="bi bi-envelope-at-fill"></i></a>
-            </div>
+
+    <main id="contenido">
+      <section class="page-hero page-hero--circuit">
+        <div class="container">
+          <p class="eyebrow">95i · Team Technology</p>
+          <h1 class="title-xl">El equipo detrás<br>de EnerViento</h1>
+          <p class="lead">Seis desarrolladores del curso Full Stack de Rolling Code que diseñamos, maquetamos y publicamos este sitio como proyecto final.</p>
+          <div class="stats">
+            <div class="stat"><strong>6</strong><span>desarrolladores</span></div>
+            <div class="stat"><strong>280</strong><span>commits</span></div>
+            <div class="stat"><strong>81</strong><span>pull requests</span></div>
           </div>
         </div>
       </section>
-      <div class="text-center p-4" style="background-color: rgba(209, 210, 210, 0.901)">
-        © 2024 Derechos de autor:
-        <a class="text-reset fw-bold text text-decoration-none" href="https://enerviento.netlify.app/"
-          target="_blank">enerviento.netlify.app</a>
+
+      <!-- EQUIPO -->
+      <section class="section section--paper" id="equipo">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Desarrolladores</p>
+            <h2 class="title-lg">Quiénes lo hicimos</h2>
+          </div>
+          <div class="team">
+            <article class="member reveal">
+              <div class="member__photo"><img src="../assets/img/team/diego-pizarro.webp" alt="Diego Pizarro" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Diego Pizarro</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Mi objetivo es crear programas y aplicaciones que resuelvan problemas del mundo real y mejoren la vida de las personas: dominar tecnologías relevantes, colaborar en equipo y seguir aprendiendo.</p>
+                <div class="member__links">
+                  <a href="https://github.com/diegoandrespizarro" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://diego-pizarro.netlify.app/" target="_blank" rel="noopener"><i class="bi bi-globe2" aria-hidden="true"></i> Portfolio</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="member reveal" style="--delay: .08s">
+              <div class="member__photo"><img src="../assets/img/team/agostina-suarez.webp" alt="Agostina Suarez" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Agostina Suarez</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Quiero convertirme en una gran full stack developer e incorporar mis conocimientos de diseño, ya sea trabajando en una empresa o de forma freelance.</p>
+                <div class="member__links">
+                  <a href="https://github.com/agosssuarez" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="member reveal" style="--delay: .16s">
+              <div class="member__photo"><img src="../assets/img/team/lisandro-vera.webp" alt="Lisandro Vera" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Lisandro Vera</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Busco adquirir todo el conocimiento posible en desarrollo web para formar parte de grandes proyectos. Mi anhelo personal: crear una red social relevante para sus usuarios.</p>
+                <div class="member__links">
+                  <a href="https://github.com/LisandroVera" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="member reveal">
+              <div class="member__photo"><img src="../assets/img/team/mariano-godoy.webp" alt="Mariano Godoy" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Mariano Godoy</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Me preparo para convertirme en un desarrollador senior sin dejar de aprender cosas nuevas. La constancia y la dedicación son la base de todo.</p>
+                <div class="member__links">
+                  <a href="https://github.com/Mariano-Godoy" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="member reveal" style="--delay: .08s">
+              <div class="member__photo"><img src="../assets/img/team/lucas-ulloa.webp" alt="Lucas Ulloa" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Lucas Ulloa</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Mi meta es construir un futuro como nómada digital: cumplir objetivos en plazos cortos, de forma remota y desde cualquier lugar del planeta.</p>
+                <div class="member__links">
+                  <a href="https://github.com/1985laual" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="member reveal" style="--delay: .16s">
+              <div class="member__photo"><img src="../assets/img/team/jeremias-pedraza.webp" alt="Jeremías Pedraza" width="600" height="600" loading="lazy"></div>
+              <div class="member__body">
+                <h3>Jeremías Pedraza</h3>
+                <p class="member__role">Full Stack Developer</p>
+                <p>Estudio Ingeniería en Sistemas y quiero aprovechar todo lo aprendido en Rolling Code para dedicarme a la programación.</p>
+                <div class="member__links">
+                  <a href="https://github.com/jpedraza-1" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- CÓMO TRABAJAMOS -->
+      <section class="section">
+        <div class="container grid-2">
+          <div class="reveal">
+            <p class="eyebrow">Cómo trabajamos</p>
+            <h2 class="title-lg">Un flujo de equipo real</h2>
+            <p class="lead">Cada funcionalidad se desarrolló en su propia rama, se integró a <code>Develop</code> mediante pull requests y se publicó desde <code>master</code> con deploy automático en Netlify.</p>
+          </div>
+          <div class="reveal" style="--delay: .1s">
+            <ul class="stack" aria-label="Tecnologías utilizadas">
+              <li><i class="bi bi-filetype-html" aria-hidden="true"></i>HTML semántico</li>
+              <li><i class="bi bi-filetype-css" aria-hidden="true"></i>CSS moderno</li>
+              <li><i class="bi bi-filetype-js" aria-hidden="true"></i>JavaScript</li>
+              <li><i class="bi bi-phone" aria-hidden="true"></i>Diseño responsive</li>
+              <li><i class="bi bi-git" aria-hidden="true"></i>Git · ramas feature</li>
+              <li><i class="bi bi-github" aria-hidden="true"></i>GitHub · pull requests</li>
+              <li><i class="bi bi-cloud-arrow-up" aria-hidden="true"></i>Netlify</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section" style="padding-top: 0">
+        <div class="container">
+          <div class="cta-band reveal">
+            <div>
+              <h2 class="title-md">¿Querés ver el código?</h2>
+              <p>El repositorio completo, con todo el historial del equipo, está en GitHub.</p>
+            </div>
+            <a class="btn btn--primary" href="https://github.com/diegoandrespizarro/Team-Technology" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Ver repositorio</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="../index.html"><i class="bi bi-wind" aria-hidden="true"></i>EnerViento</a>
+            <p class="disclaimer">Proyecto final del curso Full Stack de Rolling Code (equipo 95i). EnerViento es una empresa ficticia; la tecnología y las imágenes de referencia corresponden a Vortex Bladeless.</p>
+          </div>
+          <div>
+            <h4>Sitio</h4>
+            <ul class="footer-links">
+              <li><a href="../index.html">Inicio</a></li>
+              <li><a href="./tecnologia.html">Tecnología</a></li>
+              <li><a href="./aboutus.html">Equipo</a></li>
+              <li><a href="../index.html#contacto">Contacto</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Proyecto</h4>
+            <ul class="footer-links">
+              <li><a href="https://github.com/diegoandrespizarro/Team-Technology" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> Código en GitHub</a></li>
+              <li><a href="./aboutus.html#equipo">Desarrolladores</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2024 EnerViento · Team Technology</span>
+          <span>Hecho con HTML, CSS y JavaScript</span>
+        </div>
       </div>
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <button class="to-top" type="button" aria-label="Volver arriba"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
   </body>
 </html>
